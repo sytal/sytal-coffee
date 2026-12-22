@@ -17,8 +17,9 @@ export default defineConfig({
         },
     },
     server: {
+        watch: { ignored: ['**/vendor/**', '**/node_modules/**', '**/storage/**'] },
         host: '0.0.0.0',
-        port: 5173,
+        port: 5108,
         strictPort: true,
         hmr: {
             host: '192.168.100.13',

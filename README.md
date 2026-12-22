@@ -183,8 +183,8 @@ php artisan key:generate
 # Set DB_DATABASE, DB_USERNAME, DB_PASSWORD, ADMIN_EMAIL and ADMIN_PASSWORD in .env
 
 php artisan migrate --seed
-npm run build            # or `npm run dev` while developing
-php artisan serve
+npm run build            # or `npm run dev` while developing (Vite on port 5108)
+php artisan serve        # http://127.0.0.1:8011 (SERVER_PORT in .env.example, the mobile app expects 8011)
 ```
 
 Admin image uploads go straight to `public/uploads/`, so no `storage:link` is needed. The `php/uploads.ini` file raises PHP's upload limit for local development. Start the server with `PHP_INI_SCAN_DIR=":$PWD/php" php artisan serve` to load it.
